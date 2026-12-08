@@ -8,13 +8,11 @@ int minimumAverageDifference(vector<int>& nums) {
         int answer=-1;
         for (int i = 0; i < n; i++)
         {
-            int x,y,z;
+            int z;
             if(n-i-1==0){
                  z=((forward+nums[i])/(i+1));
             }else{
-             x=(forward+nums[i])/(i+1);
-             y=(sum-forward-nums[i])/(n-i-1);
-             z=x-y;
+             z=(forward+nums[i])/(i+1)-(sum-forward-nums[i])/(n-i-1);
             }
             forward=forward+nums[i];
             if(abs(z)<ans){

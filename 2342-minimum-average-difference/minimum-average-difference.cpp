@@ -18,7 +18,7 @@ int minimumAverageDifference(vector<int>& nums) {
             if(abs(z)<ans){
                 answer=i;
             }
-            if(abs(z)==0){return i;}
+           
             ans=min(ans, abs(z));
         }
         

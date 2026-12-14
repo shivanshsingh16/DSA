@@ -17,7 +17,7 @@ public:
     int countPyramids(vector<vector<int>>& grid) {
         int x = checks(grid);
         reverse(begin(grid), end(grid));
-        x =x+ checks(grid);
+        x += checks(grid);
         return x;
     }
 };

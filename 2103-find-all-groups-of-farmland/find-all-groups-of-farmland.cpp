@@ -1,6 +1,6 @@
 class Solution {
 public:
-vector<vector<int>> dir = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
+vector<vector<int>> dir = {{0, 1}, {1, 0}};
 vector<vector<int>> answer;
 void dfs(vector<vector<int>> &land, int i, int j, int n, int m, int &max_row, int &max_col)
 {
